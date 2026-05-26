@@ -45,7 +45,7 @@ Desarrollador web junior con base en **Jerez de la Frontera** 🌞, apasionado p
 | [mi-primer-how-to](https://github.com/santigg07/mi-primer-how-to) | Guía tutorial paso a paso | HTML |
 | [Mejora-CRUD-eventos-deportivos](https://github.com/santigg07/Mejora-CRUD-eventos-deportivos) | CRUD completo de eventos deportivos | PHP |
 | [Consumo-de-API-en-PHP](https://github.com/santigg07/Consumo-de-API-en-PHP) | Integración y consumo de APIs externas | PHP |
-| [DAW-DDAW](https://github.com/santigg07/DAW-DDAW) | Proyectos del grado de Desarrollo Web | HTML |
+| [parque_atracciones](https://github.com/santigg07/parque_atracciones.git) | Proyectos del grado de Desarrollo Web | HTML |
 
 
 
