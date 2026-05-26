@@ -47,17 +47,7 @@ Desarrollador web junior con base en **Jerez de la Frontera** 🌞, apasionado p
 | [Consumo-de-API-en-PHP](https://github.com/santigg07/Consumo-de-API-en-PHP) | Integración y consumo de APIs externas | PHP |
 | [DAW-DDAW](https://github.com/santigg07/DAW-DDAW) | Proyectos del grado de Desarrollo Web | HTML |
 
----
 
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=santigg07&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santigg07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
 
 ## 📬 Contacto
 
